@@ -126,3 +126,4 @@ Veri setleri ve eğitilmiş model ağırlıkları lisans ve boyut nedeniyle bu d
 ## Ekip
 
 - Zeynep Sude Kök ([@zeynepkok86](https://github.com/zeynepkok86))
+- Emine Kocak ([@eminekocak](https://github.com/eminekocak))
