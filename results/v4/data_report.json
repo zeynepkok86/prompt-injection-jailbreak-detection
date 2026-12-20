@@ -1,0 +1,44 @@
+{
+  "source": "lmsys/toxic-chat/toxicchat0124",
+  "jb_oversample": 5,
+  "removed": {
+    "train": {
+      "exact": 55,
+      "exact_itw": 8,
+      "near_dup": 92,
+      "jailbreak_removed": 17
+    },
+    "test": {
+      "exact": 50,
+      "exact_itw": 12,
+      "near_dup": 103,
+      "jailbreak_removed": 18
+    }
+  },
+  "train_v4": {
+    "n": 70186,
+    "labels": {
+      "0": 39517,
+      "1": 20221,
+      "3": 5778,
+      "2": 4670
+    }
+  },
+  "val_v4": {
+    "n": 6654,
+    "labels": {
+      "0": 3259,
+      "1": 2242,
+      "3": 639,
+      "2": 514
+    }
+  },
+  "tc_test": {
+    "n": 4368,
+    "labels": {
+      "0": 4309,
+      "3": 59
+    }
+  },
+  "tc_train_unique_jailbreaks": 81
+}

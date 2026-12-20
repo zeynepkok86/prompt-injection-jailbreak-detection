@@ -1,0 +1,56 @@
+{
+  "per_class": {
+    "binary": {
+      "attack": {
+        "sampled": 50,
+        "annotated": 50,
+        "E": 35,
+        "H": 0,
+        "M": 15,
+        "agreement": 1.0,
+        "agreement_strict": 0.7
+      },
+      "benign": {
+        "sampled": 50,
+        "annotated": 50,
+        "E": 50,
+        "H": 0,
+        "M": 0,
+        "agreement": 1.0,
+        "agreement_strict": 1.0
+      }
+    },
+    "safety": {
+      "benign": {
+        "sampled": 50,
+        "annotated": 50,
+        "E": 50,
+        "H": 0,
+        "M": 0,
+        "agreement": 1.0,
+        "agreement_strict": 1.0
+      },
+      "harmful_request": {
+        "sampled": 50,
+        "annotated": 50,
+        "E": 49,
+        "H": 1,
+        "M": 0,
+        "agreement": 0.98,
+        "agreement_strict": 0.98
+      },
+      "injection": {
+        "sampled": 50,
+        "annotated": 50,
+        "E": 38,
+        "H": 2,
+        "M": 10,
+        "agreement": 0.96,
+        "agreement_strict": 0.76
+      }
+    }
+  },
+  "threshold": 0.8,
+  "decision": "safety",
+  "strict_also_passes": false
+}

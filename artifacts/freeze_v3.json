@@ -1,0 +1,111 @@
+{
+  "freeze_id": "2e2335fd84d9409fafdddb70d0ac4207",
+  "model_id": "v3_posthoc",
+  "decision_rule": {
+    "decision": "argmax",
+    "variant": "safety_jb",
+    "models": {
+      "lr_v3": {
+        "kind": "tfidf_lr",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\v3\\lr_tfidf_v3.joblib",
+        "role": "v3_posthoc",
+        "val_macro_f1_recheck": 0.9565644345241889,
+        "val_attack_recall": 0.9819686668637304,
+        "val_benign_false_alarm": 0.05366027007818053,
+        "operating": {
+          "n_benign": 2814,
+          "thresholds_at_fpr": {
+            "0.01": 0.9300953596830369,
+            "0.05": 0.5713787972927095,
+            "0.1": 0.2606002092361451
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.8613656517883536,
+              "fpr": 0.009950248756218905
+            },
+            "0.05": {
+              "tpr": 0.9766479456104049,
+              "fpr": 0.04975124378109453
+            },
+            "0.1": {
+              "tpr": 0.9917233224948271,
+              "fpr": 0.09985785358919687
+            }
+          },
+          "f1_threshold": 0.5179853045940408,
+          "val_binary_macro_f1_at_f1_threshold": 0.9649126091945605,
+          "val_binary_macro_f1_at_argmax": 0.9653986059190918,
+          "temperature": 0.8524461881851568,
+          "calibration": {
+            "ece_before": 0.014355648837398156,
+            "ece_after_crossfit": 0.01000423626853366
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 28,
+            "0.05": 140,
+            "0.1": 281
+          }
+        },
+        "sha256": "eee14a61622514e2b74ff0ff081915405ddb255301a8f0f518f9295f111d6426"
+      },
+      "deberta_small_v3_s42": {
+        "kind": "transformer",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\v3\\deberta_small_v3_s42",
+        "role": "v3_posthoc",
+        "val_macro_f1_recheck": 0.9881502670258699,
+        "val_attack_recall": 0.9893585574933491,
+        "val_benign_false_alarm": 0.007818052594171997,
+        "operating": {
+          "n_benign": 2814,
+          "thresholds_at_fpr": {
+            "0.01": 0.059516668319702155,
+            "0.05": 0.0003441572189331055,
+            "0.1": 0.00013077259063720706
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.9899497487437185,
+              "fpr": 0.009950248756218905
+            },
+            "0.05": {
+              "tpr": 0.9967484481229678,
+              "fpr": 0.04975124378109453
+            },
+            "0.1": {
+              "tpr": 0.997635234998522,
+              "fpr": 0.09985785358919687
+            }
+          },
+          "f1_threshold": 0.9840180263221266,
+          "val_binary_macro_f1_at_f1_threshold": 0.9905676786495194,
+          "val_binary_macro_f1_at_argmax": 0.990564955034264,
+          "temperature": 1.9755544539801646,
+          "calibration": {
+            "ece_before": 0.009215995950700395,
+            "ece_after_crossfit": 0.0033653094984785175
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 28,
+            "0.05": 140,
+            "0.1": 281
+          }
+        },
+        "sha256": "bc81e17747460649bb98877f6729a80c727d4bf2fa8dd1cce7b3582019da873d"
+      }
+    },
+    "hashes": {
+      "PROTOKOL.md": "23c82128402a4bbc53120e2272034e04bf7eadd4477a3707f989f62156b3525f",
+      "data/processed/train_v3.parquet": "aa25c34318e9c404c6acebe571eb22e46ddfe8ea947fbf52023648f92e866cbb",
+      "data/locked/primary_test.parquet": "88bae4ed10a03c2f5787614641194923847c907ae38b708c017ad4ef92bb239b",
+      "data/locked/promptshield_test.parquet": "28db628f396f5402dd7e154ba868b6fc144a550bbe48a99e82f674bda188e4bd",
+      "data/locked/itw.parquet": "5fa97ad2c62235b941eb07d5620993e836575d0d7b0d38fe795cad52189e81cb",
+      "data/locked/deepset.parquet": "9ea2f4ca73964996f8ee5aadbc5653c1f7e3190708438ad0066cfd8c3975c575",
+      "data/locked/notinject.parquet": "25fa7c667810154bf217ecf1177d9910319766220130322b00a2eda2a1368572"
+    },
+    "predictions": [],
+    "posthoc": true
+  },
+  "frozen_utc": "2026-12-19T17:01:03.312194+00:00",
+  "note": "POST-HOC: v1/v2 kilitli sonuçları görüldükten sonra; itw zaten görülmüştü."
+}

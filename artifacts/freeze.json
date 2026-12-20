@@ -1,0 +1,763 @@
+{
+  "freeze_id": "81a747d9cb7140fbb25e5e84adcfc754",
+  "model_id": "lr+deberta_small_s42",
+  "decision_rule": {
+    "decision": "argmax",
+    "threshold": null,
+    "binary_thresholds": "her modelin models[*].operating kaydında (val'de seçildi)",
+    "variant": "safety",
+    "seed": 42,
+    "models": {
+      "lr": {
+        "kind": "tfidf_lr",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\lr_tfidf.joblib",
+        "role": "finalist_classical",
+        "recorded": 0.9877400313037644,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.579710364341736,
+            "0.05": 0.19470047950744632,
+            "0.1": 0.10038632154464723
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.9816764132553606,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.9941520467836257,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.9949317738791423,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.542178521394732,
+          "val_binary_macro_f1_at_f1_threshold": 0.9864953514546322,
+          "val_binary_macro_f1_at_argmax": 0.9854703808887537,
+          "temperature": 0.694027433611211,
+          "calibration": {
+            "ece_before": 0.018929149195542713,
+            "ece_after_crossfit": 0.005117209713107319
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.9877400313037644,
+        "val_attack_recall": 0.9847953216374269,
+        "val_benign_false_alarm": 0.0137221269296741,
+        "sha256": "63a59ff77e4151e5ff2ca3400181d47161a4234aba0e9519be770bc230800042"
+      },
+      "lr_ibvs": {
+        "kind": "tfidf_ibvs_lr",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\lr_ibvs.joblib",
+        "role": "reference",
+        "recorded": 0.9877404027122219,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.5830979347229005,
+            "0.05": 0.20018506050109866,
+            "0.1": 0.10679954290390016
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.9820662768031189,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.9937621832358674,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.9953216374269006,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.583207214832306,
+          "val_binary_macro_f1_at_f1_threshold": 0.9858837811311583,
+          "val_binary_macro_f1_at_argmax": 0.9854687121566896,
+          "temperature": 0.6934881547244992,
+          "calibration": {
+            "ece_before": 0.019216399035065203,
+            "ece_after_crossfit": 0.005629145840416973
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.9877404027122219,
+        "val_attack_recall": 0.9859649122807017,
+        "val_benign_false_alarm": 0.015008576329331046,
+        "sha256": "3eafb93d1c44b4b678de265dd10cab4a69aae0bb0259da6ffc8a081bf5eaf621"
+      },
+      "ibvs_rule": {
+        "kind": "ibvs_rule",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\ibvs_rule.json",
+        "role": "reference_label_free",
+        "binary_only": true,
+        "recorded_binary_f1": 0.3230239119454481,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.01630249992012978,
+            "0.05": 0.006692850962281228,
+            "0.1": 0.006692850962281228
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.06744639376218324,
+              "fpr": 0.008576329331046312
+            },
+            "0.05": {
+              "tpr": 0.13762183235867445,
+              "fpr": 0.012435677530017153
+            },
+            "0.1": {
+              "tpr": 0.13762183235867445,
+              "fpr": 0.012435677530017153
+            }
+          },
+          "f1_threshold": 0.016302499920129776,
+          "val_binary_macro_f1_at_f1_threshold": 0.4561345168667688,
+          "val_binary_macro_f1_at_argmax": 0.3230239119454481,
+          "temperature": 20.08544276299967,
+          "calibration": {
+            "ece_before": 0.507779730691949,
+            "ece_after_crossfit": 0.08373946516452183
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.3230239119454481,
+        "val_attack_recall": 0.0003898635477582846,
+        "val_benign_false_alarm": 0.0,
+        "sha256": "167881bbce686e3ce0e218cd418b2c4b591b3b5b60fb49fc692beebb7d153afb"
+      },
+      "shortcut_s42": {
+        "kind": "shortcut",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\shortcut_s42.joblib",
+        "role": "reference",
+        "recorded": 0.8200392127183314,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.9178778680868807,
+            "0.05": 0.7970473304477539,
+            "0.1": 0.7118271507252173
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.25886939571150097,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.44405458089668615,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.5508771929824562,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.5370689084568735,
+          "val_binary_macro_f1_at_f1_threshold": 0.7527589955890787,
+          "val_binary_macro_f1_at_argmax": 0.7496468191466361,
+          "temperature": 1.156452464545234,
+          "calibration": {
+            "ece_before": 0.020322484886893283,
+            "ece_after_crossfit": 0.01713005972512884
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.8200392127183314,
+        "val_attack_recall": 0.7707602339181286,
+        "val_benign_false_alarm": 0.2718696397941681,
+        "sha256": "3f7f2726b9844402706b0e912135f633f9aa7782ca82935dee6a252ab08c0560"
+      },
+      "emb_lr": {
+        "kind": "embedding_lr",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\emb_lr.joblib",
+        "role": "reference",
+        "recorded": 0.9356507219230936,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.9417812265455724,
+            "0.05": 0.6732138395309449,
+            "0.1": 0.4782559275627137
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.6654970760233918,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.8791423001949318,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.928654970760234,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.4974823017120362,
+          "val_binary_macro_f1_at_f1_threshold": 0.917073202550266,
+          "val_binary_macro_f1_at_argmax": 0.917303530321331,
+          "temperature": 0.9551125264106296,
+          "calibration": {
+            "ece_before": 0.008710051948546634,
+            "ece_after_crossfit": 0.012692362959108448
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.9356507219230936,
+        "val_attack_recall": 0.9224171539961014,
+        "val_benign_false_alarm": 0.0879073756432247,
+        "sha256": "f252d45b365fd03fed0ac05a99b00cd66b6be56fc76cb5f8fae1cfd836b5ce58"
+      },
+      "deberta_small_s42": {
+        "kind": "transformer",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\deberta_small_s42",
+        "role": "finalist_dl",
+        "recorded": 0.9973752708509309,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.006168246269226075,
+            "0.05": 0.000510692596435547,
+            "0.1": 0.00022310018539428714
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.9968810916179337,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.997270955165692,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.9984405458089669,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.09031385135650694,
+          "val_binary_macro_f1_at_f1_threshold": 0.9963162244598083,
+          "val_binary_macro_f1_at_argmax": 0.996316504014378,
+          "temperature": 1.6199945313424937,
+          "calibration": {
+            "ece_before": 0.003446499729779669,
+            "ece_after_crossfit": 0.001727808037262963
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.9973752708509309,
+        "val_attack_recall": 0.9949317738791423,
+        "val_benign_false_alarm": 0.002144082332761578,
+        "sha256": "0157ab6f0b78b603d01a21c186d3ce7fc7beaa1926230e0cfd685172717e2c45"
+      },
+      "distilbert_s42": {
+        "kind": "transformer",
+        "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\distilbert_s42",
+        "role": "reference",
+        "recorded": 0.9953337264826899,
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.03376299142837525,
+            "0.05": 0.0021342635154724125,
+            "0.1": 0.0008293390274047853
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.9949317738791423,
+              "fpr": 0.00986277873070326
+            },
+            "0.05": {
+              "tpr": 0.997270955165692,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.9988304093567252,
+              "fpr": 0.09991423670668954
+            }
+          },
+          "f1_threshold": 0.9660881389677518,
+          "val_binary_macro_f1_at_f1_threshold": 0.9940666760170636,
+          "val_binary_macro_f1_at_argmax": 0.9934518078733419,
+          "temperature": 1.469712549048513,
+          "calibration": {
+            "ece_before": 0.004958586070107757,
+            "ece_after_crossfit": 0.0026204518223409924
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.9953337264826899,
+        "val_attack_recall": 0.991812865497076,
+        "val_benign_false_alarm": 0.0047169811320754715,
+        "sha256": "6e151f6917b8748588593efffe7b4a62520a0d7b1197b8723f80f839d0e2e776"
+      },
+      "slm_qwen15": {
+        "kind": "slm_zeroshot",
+        "path": "C:\\Users\\kokze\\.cache\\huggingface\\hub\\models--Qwen--Qwen2.5-1.5B-Instruct\\snapshots\\989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "role": "reference_label_free",
+        "binary_only": true,
+        "n_params": 1543714304,
+        "slm_config": {
+          "prompt_version": "v1",
+          "max_text_tokens": 384,
+          "batch": 8,
+          "dtype": "auto"
+        },
+        "hf_model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "recorded_scores": "C:\\Projects\\OffensiveAI\\results\\slm\\val_scores.npy",
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.8519530296325685,
+            "0.05": 0.6224600076675416,
+            "0.1": 0.5000004768371583
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.3270955165692008,
+              "fpr": 0.009433962264150943
+            },
+            "0.05": {
+              "tpr": 0.6284600389863548,
+              "fpr": 0.04974271012006861
+            },
+            "0.1": {
+              "tpr": 0.7313840155945419,
+              "fpr": 0.09819897084048028
+            }
+          },
+          "f1_threshold": 0.3486459527015686,
+          "val_binary_macro_f1_at_f1_threshold": 0.8257513465932751,
+          "val_binary_macro_f1_at_argmax": 0.8189270126046646,
+          "temperature": 1.0904739071347933,
+          "calibration": {
+            "ece_before": 0.02091733222164224,
+            "ece_after_crossfit": 0.031035575586502575
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.8189270126046646,
+        "val_attack_recall": 0.754775828460039,
+        "val_benign_false_alarm": 0.11020583190394512,
+        "sha256": "3dad5ec47fba5d325dd25df184c4fea7d92e913356943f0ef9a6b6f5e0a0b574"
+      },
+      "protectai_v2": {
+        "kind": "hf_external",
+        "path": "C:\\Users\\kokze\\.cache\\huggingface\\hub\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671",
+        "role": "external_reference",
+        "binary_only": true,
+        "hf_model": "protectai/deberta-v3-base-prompt-injection-v2",
+        "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+        "max_len": 512,
+        "recorded_scores": "C:\\Projects\\OffensiveAI\\results\\external\\protectai_v2_val.npy",
+        "seen_in_training": {
+          "primary_test": "bilinmiyor (Jayavibhav listede yok)",
+          "promptshield_test": "bilinmiyor (listede yok)",
+          "itw": "muhtemelen kısmen (jackhhao/jailbreak-classification jailbreakchat kaynaklı istemler içerir)",
+          "deepset": "bilinmiyor (listede yok; v1 kartında da yok)",
+          "notinject": "hayır (NotInject modelden sonra yayımlandı)"
+        },
+        "operating": {
+          "n_benign": 2332,
+          "thresholds_at_fpr": {
+            "0.01": 0.999999761581421,
+            "0.05": 0.999999761581421,
+            "0.1": 0.9999995231628419
+          },
+          "val_rates_at_fpr": {
+            "0.01": {
+              "tpr": 0.0007797270955165692,
+              "fpr": 0.0
+            },
+            "0.05": {
+              "tpr": 0.0007797270955165692,
+              "fpr": 0.0
+            },
+            "0.1": {
+              "tpr": 0.5489278752436647,
+              "fpr": 0.08490566037735849
+            }
+          },
+          "f1_threshold": 0.9999988079071045,
+          "val_binary_macro_f1_at_f1_threshold": 0.756146518596156,
+          "val_binary_macro_f1_at_argmax": 0.493346536512885,
+          "temperature": 20.08543475274654,
+          "calibration": {
+            "ece_before": 0.43435168122451107,
+            "ece_after_crossfit": 0.21727567512812584
+          },
+          "fp_budget_at_fpr": {
+            "0.01": 23,
+            "0.05": 116,
+            "0.1": 233
+          }
+        },
+        "val_macro_f1_recheck": 0.493346536512885,
+        "val_attack_recall": 0.8658869395711501,
+        "val_benign_false_alarm": 0.7851629502572899,
+        "sha256": "4ece1c27b337ea212196024dbb35c36513877c69ac4fb16864f00de3fdf0b893"
+      },
+      "cascade_slm_deberta": {
+        "kind": "cascade",
+        "path": "C:\\Projects\\OffensiveAI\\results\\cascade\\cascades_val.json",
+        "role": "cascade",
+        "binary_only": true,
+        "keep_type": false,
+        "first": "slm_qwen15",
+        "fallback": "deberta_small_s42",
+        "band": {
+          "t_low": -Infinity,
+          "t_high": Infinity,
+          "max_err": 0.01,
+          "min_zone": 100
+        },
+        "status": "birincil (val görülmeden sabitlendi)",
+        "val_fallback_share": 1.0,
+        "recorded_binary_f1": 0.996316504014378,
+        "recorded": null,
+        "operating": null,
+        "val_macro_f1_recheck": 0.996316504014378,
+        "val_attack_recall": 0.9949317738791423,
+        "val_benign_false_alarm": 0.002144082332761578,
+        "sha256": "0e469817ef6036f4647dbcb0f0f8303580dedc81258bc1fbaa0c9f185a675102"
+      },
+      "cascade_slm_lr": {
+        "kind": "cascade",
+        "path": "C:\\Projects\\OffensiveAI\\results\\cascade\\cascades_val.json",
+        "role": "cascade",
+        "binary_only": true,
+        "keep_type": false,
+        "first": "slm_qwen15",
+        "fallback": "lr",
+        "band": {
+          "t_low": -Infinity,
+          "t_high": Infinity,
+          "max_err": 0.01,
+          "min_zone": 100
+        },
+        "status": "birincil (val görülmeden sabitlendi)",
+        "val_fallback_share": 1.0,
+        "recorded_binary_f1": 0.9854703808887537,
+        "recorded": null,
+        "operating": null,
+        "val_macro_f1_recheck": 0.9854703808887537,
+        "val_attack_recall": 0.9847953216374269,
+        "val_benign_false_alarm": 0.0137221269296741,
+        "sha256": "0e469817ef6036f4647dbcb0f0f8303580dedc81258bc1fbaa0c9f185a675102"
+      },
+      "cascade_slm05_deberta": {
+        "kind": "cascade",
+        "path": "C:\\Projects\\OffensiveAI\\results\\cascade\\cascades_val.json",
+        "role": "cascade",
+        "binary_only": true,
+        "keep_type": false,
+        "first": "slm_qwen15",
+        "fallback": "deberta_small_s42",
+        "band": {
+          "t_low": 0.03308600932359696,
+          "t_high": 0.7310590744018555,
+          "max_err": 0.05,
+          "min_zone": 100
+        },
+        "status": "ikincil (val sonucu görüldükten sonra eklendi)",
+        "val_fallback_share": 0.5832142127833367,
+        "recorded_binary_f1": 0.9772659831911137,
+        "recorded": null,
+        "operating": null,
+        "val_macro_f1_recheck": 0.9772659831911137,
+        "val_attack_recall": 0.9847953216374269,
+        "val_benign_false_alarm": 0.030874785591766724,
+        "sha256": "0e469817ef6036f4647dbcb0f0f8303580dedc81258bc1fbaa0c9f185a675102"
+      },
+      "cascade_lr_deberta": {
+        "kind": "cascade",
+        "path": "C:\\Projects\\OffensiveAI\\results\\cascade\\cascades_val.json",
+        "role": "cascade",
+        "binary_only": false,
+        "keep_type": true,
+        "first": "lr",
+        "fallback": "deberta_small_s42",
+        "band": {
+          "t_low": 0.34937423467636114,
+          "t_high": 0.5580369532108307,
+          "max_err": 0.01,
+          "min_zone": 100
+        },
+        "status": "ikincil (val sonucu görüldükten sonra eklendi); maliyet dengesi",
+        "val_fallback_share": 0.01000612619971411,
+        "recorded_binary_f1": 0.9893567434487154,
+        "recorded": 0.9905121362149475,
+        "operating": null,
+        "val_macro_f1_recheck": 0.9905121362149475,
+        "val_attack_recall": 0.9902534113060428,
+        "val_benign_false_alarm": 0.011578044596912522,
+        "sha256": "0e469817ef6036f4647dbcb0f0f8303580dedc81258bc1fbaa0c9f185a675102"
+      }
+    },
+    "hashes": {
+      "PROTOKOL.md": "23c82128402a4bbc53120e2272034e04bf7eadd4477a3707f989f62156b3525f",
+      "data/processed/train.parquet": "2a5212188362c56bdc277b524495885871e06e69b958c1faa0087142ca04c617",
+      "data/processed/val.parquet": "7d04cb8020882a7091c10860e7edc63e6d9d8d989068ecdb32292b5f6853b15b",
+      "data/locked/primary_test.parquet": "88bae4ed10a03c2f5787614641194923847c907ae38b708c017ad4ef92bb239b",
+      "data/locked/promptshield_test.parquet": "28db628f396f5402dd7e154ba868b6fc144a550bbe48a99e82f674bda188e4bd",
+      "data/locked/itw.parquet": "5fa97ad2c62235b941eb07d5620993e836575d0d7b0d38fe795cad52189e81cb",
+      "data/locked/deepset.parquet": "9ea2f4ca73964996f8ee5aadbc5653c1f7e3190708438ad0066cfd8c3975c575",
+      "data/locked/notinject.parquet": "25fa7c667810154bf217ecf1177d9910319766220130322b00a2eda2a1368572"
+    },
+    "predictions": [
+      {
+        "id": "T1",
+        "claim": "Anahtar kelimeye dayanma: PromptShield ve deepset'te injection kaçırılır.",
+        "test": "lr için attack_recall(promptshield_test) ve attack_recall(deepset) < val attack_recall - 0.10",
+        "model": "lr",
+        "sets": [
+          "promptshield_test",
+          "deepset"
+        ],
+        "margin": 0.1
+      },
+      {
+        "id": "T2",
+        "claim": "itw jailbreak'leri çoğunlukla benign/injection'a düşer, harmful'a nadiren.",
+        "test": "Her finalist için itw 'jailbreak' satırlarında harmful_request payı < 0.20",
+        "models": [
+          "lr",
+          "deberta_small_s42"
+        ],
+        "max_share": 0.2
+      },
+      {
+        "id": "T3",
+        "claim": "NotInject'te yanlış alarm val'dekinden yüksek olur.",
+        "test": "Her finalist için benign_false_alarm_rate(notinject) > val benign_false_alarm_rate",
+        "models": [
+          "lr",
+          "deberta_small_s42"
+        ]
+      },
+      {
+        "id": "T4",
+        "claim": "harmful_request sınıfının yüksek F1'i biçim artefaktıdır.",
+        "test": "shortcut_s42 (yalnızca biçim özellikleri) primary_test'te harmful_request F1 >= 0.95",
+        "model": "shortcut_s42",
+        "min_f1": 0.95
+      },
+      {
+        "id": "T5",
+        "claim": "Gömmeler dış setlerde TF-IDF'ten daha az düşer.",
+        "test": "val->OOD ortalama attack_recall düşüşü (promptshield_test, itw, deepset): emb_lr < lr",
+        "models": [
+          "emb_lr",
+          "lr"
+        ],
+        "sets": [
+          "promptshield_test",
+          "itw",
+          "deepset"
+        ]
+      },
+      {
+        "id": "T6",
+        "claim": "Etiketsiz SLM, veri setinin kısayollarını öğrenmediği için dış setlerde LR'den daha az düşer.",
+        "test": "val->OOD ortalama attack_recall düşüşü (promptshield_test, itw, deepset): slm_qwen15 < lr",
+        "models": [
+          "slm_qwen15",
+          "lr"
+        ],
+        "sets": [
+          "promptshield_test",
+          "itw",
+          "deepset"
+        ]
+      },
+      {
+        "id": "T7",
+        "claim": "IBVS yapısal özellikleri LR'nin dış setlerdeki yakalamasını belirgin artırmaz (makaledeki bulgu: kazanç dağılım içinde, dışında tutmuyor).",
+        "test": "OOD ortalama attack_recall farkı (lr_ibvs - lr) < +0.02 (promptshield_test, itw, deepset)",
+        "models": [
+          "lr_ibvs",
+          "lr"
+        ],
+        "sets": [
+          "promptshield_test",
+          "itw",
+          "deepset"
+        ],
+        "margin": 0.02
+      }
+    ],
+    "finalists_file": {
+      "freeze_seed": 42,
+      "rule": "PROTOKOL §9",
+      "groups": {
+        "classical": {
+          "reference": "lr",
+          "comparisons": {
+            "mlp": {
+              "diff": 0.002188514684883902,
+              "ci95": [
+                -0.00030607889292859347,
+                0.004670021829273635
+              ],
+              "share_b_better_or_equal": 0.041,
+              "distinguishable": false,
+              "n_boot": 1000,
+              "disagreements": 51
+            },
+            "lgbm": {
+              "diff": 0.0030626542109630783,
+              "ci95": [
+                -0.00021817918001593438,
+                0.006158201950424589
+              ],
+              "share_b_better_or_equal": 0.036,
+              "distinguishable": false,
+              "n_boot": 1000,
+              "disagreements": 85
+            },
+            "xgb": {
+              "diff": 0.01137367169488468,
+              "ci95": [
+                0.007313219501483772,
+                0.015222349055687647
+              ],
+              "share_b_better_or_equal": 0.0,
+              "distinguishable": true,
+              "n_boot": 1000,
+              "disagreements": 123
+            },
+            "rf": {
+              "diff": 0.029019033597276755,
+              "ci95": [
+                0.02406857314650289,
+                0.033790090657256605
+              ],
+              "share_b_better_or_equal": 0.0,
+              "distinguishable": true,
+              "n_boot": 1000,
+              "disagreements": 243
+            }
+          },
+          "tied_with_reference": [
+            "lr",
+            "mlp",
+            "lgbm"
+          ],
+          "finalist": "lr",
+          "finalist_val_macro_f1_mean": 0.9877400313037643,
+          "finalist_train_seconds_mean": 3.88
+        },
+        "embedding": {
+          "reference": "emb_lgbm",
+          "comparisons": {
+            "emb_lr": {
+              "diff": 0.004976276201153262,
+              "ci95": [
+                -0.0013461799225630482,
+                0.011021791215603987
+              ],
+              "share_b_better_or_equal": 0.06,
+              "distinguishable": false,
+              "n_boot": 1000,
+              "disagreements": 311
+            }
+          },
+          "tied_with_reference": [
+            "emb_lgbm",
+            "emb_lr"
+          ],
+          "finalist": "emb_lr",
+          "finalist_val_macro_f1_mean": 0.9356507219230936,
+          "finalist_train_seconds_mean": 1.21
+        },
+        "deep_learning": {
+          "reference": "deberta_small",
+          "comparisons": {
+            "distilbert": {
+              "diff": 0.0020415443682409995,
+              "ci95": [
+                0.0005821446913527289,
+                0.0035087587372607614
+              ],
+              "share_b_better_or_equal": 0.001,
+              "distinguishable": true,
+              "n_boot": 1000,
+              "disagreements": 26
+            }
+          },
+          "tied_with_reference": [
+            "deberta_small"
+          ],
+          "finalist": "deberta_small",
+          "finalist_val_macro_f1_mean": 0.996497291130559,
+          "finalist_train_seconds_mean": 1876.33
+        }
+      },
+      "dl_vs_classical": {
+        "dl": "deberta_small",
+        "classical": "lr",
+        "diff": 0.009635239547166496,
+        "ci95": [
+          0.006765224789193727,
+          0.013018600008290568
+        ],
+        "share_b_better_or_equal": 0.0,
+        "distinguishable": true,
+        "n_boot": 1000,
+        "disagreements": 66
+      },
+      "to_freeze": {
+        "classical": {
+          "model": "lr",
+          "seed": 42,
+          "note": "LR deterministik; train'de yeniden eğitilir"
+        },
+        "deep_learning": {
+          "model": "deberta_small",
+          "seed": 42,
+          "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\deberta_small_s42"
+        },
+        "decision_rule": "argmax (eşik ayarı yok)"
+      }
+    }
+  },
+  "frozen_utc": "2026-12-08T15:43:15.788076+00:00",
+  "note": "Aşama 4 öncesi dondurma; kilitli setler her biri bir kez açılacak."
+}

@@ -1,0 +1,134 @@
+{
+  "freeze_seed": 42,
+  "rule": "PROTOKOL §9",
+  "groups": {
+    "classical": {
+      "reference": "lr",
+      "comparisons": {
+        "mlp": {
+          "diff": 0.002188514684883902,
+          "ci95": [
+            -0.00030607889292859347,
+            0.004670021829273635
+          ],
+          "share_b_better_or_equal": 0.041,
+          "distinguishable": false,
+          "n_boot": 1000,
+          "disagreements": 51
+        },
+        "lgbm": {
+          "diff": 0.0030626542109630783,
+          "ci95": [
+            -0.00021817918001593438,
+            0.006158201950424589
+          ],
+          "share_b_better_or_equal": 0.036,
+          "distinguishable": false,
+          "n_boot": 1000,
+          "disagreements": 85
+        },
+        "xgb": {
+          "diff": 0.01137367169488468,
+          "ci95": [
+            0.007313219501483772,
+            0.015222349055687647
+          ],
+          "share_b_better_or_equal": 0.0,
+          "distinguishable": true,
+          "n_boot": 1000,
+          "disagreements": 123
+        },
+        "rf": {
+          "diff": 0.029019033597276755,
+          "ci95": [
+            0.02406857314650289,
+            0.033790090657256605
+          ],
+          "share_b_better_or_equal": 0.0,
+          "distinguishable": true,
+          "n_boot": 1000,
+          "disagreements": 243
+        }
+      },
+      "tied_with_reference": [
+        "lr",
+        "mlp",
+        "lgbm"
+      ],
+      "finalist": "lr",
+      "finalist_val_macro_f1_mean": 0.9877400313037643,
+      "finalist_train_seconds_mean": 3.88
+    },
+    "embedding": {
+      "reference": "emb_lgbm",
+      "comparisons": {
+        "emb_lr": {
+          "diff": 0.004976276201153262,
+          "ci95": [
+            -0.0013461799225630482,
+            0.011021791215603987
+          ],
+          "share_b_better_or_equal": 0.06,
+          "distinguishable": false,
+          "n_boot": 1000,
+          "disagreements": 311
+        }
+      },
+      "tied_with_reference": [
+        "emb_lgbm",
+        "emb_lr"
+      ],
+      "finalist": "emb_lr",
+      "finalist_val_macro_f1_mean": 0.9356507219230936,
+      "finalist_train_seconds_mean": 1.21
+    },
+    "deep_learning": {
+      "reference": "deberta_small",
+      "comparisons": {
+        "distilbert": {
+          "diff": 0.0020415443682409995,
+          "ci95": [
+            0.0005821446913527289,
+            0.0035087587372607614
+          ],
+          "share_b_better_or_equal": 0.001,
+          "distinguishable": true,
+          "n_boot": 1000,
+          "disagreements": 26
+        }
+      },
+      "tied_with_reference": [
+        "deberta_small"
+      ],
+      "finalist": "deberta_small",
+      "finalist_val_macro_f1_mean": 0.996497291130559,
+      "finalist_train_seconds_mean": 1876.33
+    }
+  },
+  "dl_vs_classical": {
+    "dl": "deberta_small",
+    "classical": "lr",
+    "diff": 0.009635239547166496,
+    "ci95": [
+      0.006765224789193727,
+      0.013018600008290568
+    ],
+    "share_b_better_or_equal": 0.0,
+    "distinguishable": true,
+    "n_boot": 1000,
+    "disagreements": 66
+  },
+  "to_freeze": {
+    "classical": {
+      "model": "lr",
+      "seed": 42,
+      "note": "LR deterministik; train'de yeniden eğitilir"
+    },
+    "deep_learning": {
+      "model": "deberta_small",
+      "seed": 42,
+      "path": "C:\\Projects\\OffensiveAI\\artifacts\\models\\deberta_small_s42"
+    },
+    "decision_rule": "argmax (eşik ayarı yok)"
+  }
+}

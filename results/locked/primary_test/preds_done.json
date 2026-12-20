@@ -1,0 +1,42 @@
+{
+  "freeze_id": "81a747d9cb7140fbb25e5e84adcfc754",
+  "models": [
+    "lr",
+    "lr_ibvs",
+    "ibvs_rule",
+    "shortcut_s42",
+    "emb_lr",
+    "deberta_small_s42",
+    "distilbert_s42",
+    "slm_qwen15",
+    "protectai_v2",
+    "cascade_slm_deberta",
+    "cascade_slm_lr",
+    "cascade_slm05_deberta",
+    "cascade_lr_deberta"
+  ],
+  "info": {
+    "lr": {},
+    "lr_ibvs": {},
+    "ibvs_rule": {},
+    "shortcut_s42": {},
+    "emb_lr": {},
+    "deberta_small_s42": {
+      "truncated_share": 0.002904065691968756
+    },
+    "distilbert_s42": {
+      "truncated_share": 0.0036050470658922492
+    },
+    "slm_qwen15": {
+      "truncated_share": 0.00170238333667134
+    },
+    "protectai_v2": {
+      "truncated_share": 0.001001401962747847
+    },
+    "cascade_slm_deberta": {},
+    "cascade_slm_lr": {},
+    "cascade_slm05_deberta": {},
+    "cascade_lr_deberta": {}
+  },
+  "recovered": false
+}

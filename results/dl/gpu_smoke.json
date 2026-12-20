@@ -1,0 +1,164 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "torch.bfloat16",
+  "n_train": 44056,
+  "models": {
+    "distilbert": {
+      "hf_name": "distilbert-base-uncased",
+      "params_m": 67.0,
+      "token_stats": {
+        "p50": 80.0,
+        "p95": 156.0,
+        "p99": 208.01999999999953,
+        "share_over_256": 0.003,
+        "share_over_512": 0.0
+      },
+      "results": [
+        {
+          "max_len": 256,
+          "batch": 8,
+          "status": "ok",
+          "peak_gb": 1.29,
+          "sec_per_step": 0.08,
+          "est_epoch_min": 7.4,
+          "loss_finite": true,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 16,
+          "status": "ok",
+          "peak_gb": 1.68,
+          "sec_per_step": 0.118,
+          "est_epoch_min": 5.4,
+          "loss_finite": true,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 32,
+          "status": "ok",
+          "peak_gb": 2.47,
+          "sec_per_step": 0.204,
+          "est_epoch_min": 4.7,
+          "loss_finite": true,
+          "fits_safely": true
+        },
+        {
+          "max_len": 512,
+          "batch": 8,
+          "status": "ok",
+          "peak_gb": 1.7,
+          "sec_per_step": 0.129,
+          "est_epoch_min": 11.8,
+          "loss_finite": true,
+          "fits_safely": true
+        },
+        {
+          "max_len": 512,
+          "batch": 16,
+          "status": "ok",
+          "peak_gb": 2.5,
+          "sec_per_step": 0.226,
+          "est_epoch_min": 10.4,
+          "loss_finite": true,
+          "fits_safely": true
+        },
+        {
+          "max_len": 512,
+          "batch": 32,
+          "status": "ok",
+          "peak_gb": 4.12,
+          "sec_per_step": 0.412,
+          "est_epoch_min": 9.4,
+          "loss_finite": true,
+          "fits_safely": true
+        }
+      ],
+      "recommended": {
+        "max_len": 256,
+        "batch": 32,
+        "status": "ok",
+        "peak_gb": 2.47,
+        "sec_per_step": 0.204,
+        "est_epoch_min": 4.7,
+        "loss_finite": true,
+        "fits_safely": true
+      }
+    },
+    "deberta_small": {
+      "hf_name": "microsoft/deberta-v3-small",
+      "params_m": 141.9,
+      "token_stats": {
+        "p50": 74.0,
+        "p95": 145.04999999999973,
+        "p99": 195.00999999999976,
+        "share_over_256": 0.0013333333333333333,
+        "share_over_512": 0.0
+      },
+      "results": [
+        {
+          "max_len": 256,
+          "batch": 8,
+          "status": "ok",
+          "peak_gb": 2.0,
+          "sec_per_step": 0.128,
+          "est_epoch_min": 11.8,
+          "loss_finite": false,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 16,
+          "status": "ok",
+          "peak_gb": 3.05,
+          "sec_per_step": 0.223,
+          "est_epoch_min": 10.2,
+          "loss_finite": false,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 32,
+          "status": "ok",
+          "peak_gb": 5.14,
+          "sec_per_step": 0.408,
+          "est_epoch_min": 9.4,
+          "loss_finite": false,
+          "fits_safely": false
+        },
+        {
+          "max_len": 512,
+          "batch": 8,
+          "status": "ok",
+          "peak_gb": 3.57,
+          "sec_per_step": 0.308,
+          "est_epoch_min": 28.3,
+          "loss_finite": false,
+          "fits_safely": true
+        },
+        {
+          "max_len": 512,
+          "batch": 16,
+          "status": "ok",
+          "peak_gb": 6.19,
+          "sec_per_step": 1.351,
+          "est_epoch_min": 62.0,
+          "loss_finite": false,
+          "fits_safely": false
+        },
+        {
+          "max_len": 512,
+          "batch": 32,
+          "status": "ok",
+          "peak_gb": 11.42,
+          "sec_per_step": 13.504,
+          "est_epoch_min": 309.9,
+          "loss_finite": false,
+          "fits_safely": false
+        }
+      ],
+      "recommended": null
+    }
+  }
+}

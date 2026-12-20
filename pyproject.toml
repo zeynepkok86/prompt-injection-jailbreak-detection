@@ -1,0 +1,10 @@
+[project]
+name = "offai"
+version = "0.2.0"
+description = "Prompt saldirisi tespiti: Jayavibhav ile egitim, dis setlerle bagimsiz degerlendirme (ders projesi)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-q"

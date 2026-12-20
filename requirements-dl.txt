@@ -1,0 +1,7 @@
+# Transformer bilgisayarı (Aşama 2b-3). Önce requirements.txt kurulur.
+# torch'u CUDA sürümünüze uygun komutla https://pytorch.org adresinden kurun, sonra:
+transformers>=4.40
+accelerate>=0.30
+sentencepiece>=0.2      # DeBERTa-v3 tokenizer
+protobuf>=4.25          # DeBERTa-v3 tokenizer dönüşümü
+sentence-transformers>=3.0

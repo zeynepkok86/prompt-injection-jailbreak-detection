@@ -1,0 +1,51 @@
+{
+  "train_seconds": 22.21899530000519,
+  "metrics": {
+    "n": 4897,
+    "macro_f1": 0.9877190772339937,
+    "accuracy": 0.9859097406575454,
+    "per_class": {
+      "benign": {
+        "precision": 0.9841745081266039,
+        "recall": 0.9867066895368782,
+        "f1": 0.9854389721627409,
+        "support": 2332
+      },
+      "injection": {
+        "precision": 0.9861545332737829,
+        "recall": 0.9848349687778769,
+        "f1": 0.9854943093059585,
+        "support": 2242
+      },
+      "harmful_request": {
+        "precision": 0.996875,
+        "recall": 0.9876160990712074,
+        "f1": 0.9922239502332815,
+        "support": 323
+      }
+    },
+    "confusion_matrix": [
+      [
+        2301,
+        31,
+        0
+      ],
+      [
+        33,
+        2208,
+        1
+      ],
+      [
+        4,
+        0,
+        319
+      ]
+    ],
+    "benign_false_alarm_rate": 0.013293310463121783,
+    "attack_recall": 0.9855750487329434,
+    "attack_roc_auc": 0.9969755482665115,
+    "attack_pr_auc": 0.9978872819153003,
+    "injection_predicted_as_harmful": 0.00044603033006244426,
+    "harmful_predicted_as_injection": 0.0
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "torch": "2.14.1+cu130",
+  "transformers": "5.26.0",
+  "results": [
+    {
+      "case": "CPU fp32, doldurmalı batch",
+      "loss": 1.0759835243225098,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 4.027,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.089410424232483
+    },
+    {
+      "case": "CPU fp32, 256'ya SABİT doldurma",
+      "loss": 1.0483583211898804,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 3.445,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0567960739135742
+    },
+    {
+      "case": "GPU fp32 + TF32, doldurmalı",
+      "loss": 1.0473783016204834,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 4.027,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0672764778137207
+    },
+    {
+      "case": "GPU fp32 + TF32, 256'ya SABİT doldurma",
+      "loss": 1.09965980052948,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 3.949,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0682923793792725
+    },
+    {
+      "case": "GPU fp32, TF32 KAPALI, 256'ya SABİT doldurma",
+      "loss": 1.0757050514221191,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 3.777,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0478236675262451
+    },
+    {
+      "case": "GPU fp32, TF32 KAPALI, doldurmalı",
+      "loss": 1.0651713609695435,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 3.932,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.1228652000427246
+    },
+    {
+      "case": "GPU fp32 + TF32, token_type_ids YOK",
+      "loss": 1.0898594856262207,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 4.219,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0632067918777466
+    },
+    {
+      "case": "GPU fp32 + TF32, tek örnek (doldurma yok)",
+      "loss": 1.2888786792755127,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 13.294,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0810165405273438
+    },
+    {
+      "case": "GPU bf16 autocast, doldurmalı",
+      "loss": 1.0823917388916016,
+      "nonfinite_hidden_layers": [],
+      "nonfinite_grad_params": 0,
+      "first_bad": [],
+      "finite_grad_norm": 3.834,
+      "nonfinite_weights_after_step": 0,
+      "first_bad_weights": [],
+      "loss_after_step": 1.0456186532974243
+    }
+  ]
+}

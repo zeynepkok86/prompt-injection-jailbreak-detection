@@ -1,0 +1,38 @@
+[
+  {
+    "model": "LR v1",
+    "val_macro_f1": 0.9877400313037644,
+    "val_sald\u0131r\u0131_yakalama": 0.9847953216374269,
+    "val_yanl\u0131\u015f_alarm": 0.0137221269296741,
+    "hn_test_yanl\u0131\u015f_alarm": 0.11362493715434892,
+    "hn_hard_yanl\u0131\u015f_alarm": 0.12247946228528753,
+    "hn_general_yanl\u0131\u015f_alarm": 0.09538461538461539
+  },
+  {
+    "model": "LR v2",
+    "val_macro_f1": 0.9877190772339937,
+    "val_sald\u0131r\u0131_yakalama": 0.9855750487329434,
+    "val_yanl\u0131\u015f_alarm": 0.013293310463121783,
+    "hn_test_yanl\u0131\u015f_alarm": 0.029160382101558573,
+    "hn_hard_yanl\u0131\u015f_alarm": 0.033607169529499624,
+    "hn_general_yanl\u0131\u015f_alarm": 0.02
+  },
+  {
+    "model": "DeBERTa v1",
+    "val_macro_f1": 0.9973752708509309,
+    "val_sald\u0131r\u0131_yakalama": 0.9949317738791423,
+    "val_yanl\u0131\u015f_alarm": 0.002144082332761578,
+    "hn_test_yanl\u0131\u015f_alarm": 0.023629964806435394,
+    "hn_hard_yanl\u0131\u015f_alarm": 0.020911127707244213,
+    "hn_general_yanl\u0131\u015f_alarm": 0.02923076923076923
+  },
+  {
+    "model": "DeBERTa v2",
+    "val_macro_f1": 0.9965000879951641,
+    "val_sald\u0131r\u0131_yakalama": 0.9922027290448343,
+    "val_yanl\u0131\u015f_alarm": 0.0017152658662092624,
+    "hn_test_yanl\u0131\u015f_alarm": 0.005027652086475616,
+    "hn_hard_yanl\u0131\u015f_alarm": 0.0037341299477221808,
+    "hn_general_yanl\u0131\u015f_alarm": 0.007692307692307693
+  }
+]

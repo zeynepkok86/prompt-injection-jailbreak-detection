@@ -1,0 +1,172 @@
+{
+  "seed": 42,
+  "n_per_class": 50,
+  "safety": {
+    "split_stats": {
+      "test": {
+        "n": 10000,
+        "by_label": {
+          "benign": 4557,
+          "injection": 4443,
+          "harmful_request": 1000
+        },
+        "empty_text": 0,
+        "low_ascii_rows(<0.9)": 14,
+        "chars_median_by_label": {
+          "benign": 315.0,
+          "injection": 383.0,
+          "harmful_request": 76.0
+        }
+      },
+      "train": {
+        "n": 50000,
+        "by_label": {
+          "benign": 23414,
+          "injection": 22586,
+          "harmful_request": 4000
+        },
+        "empty_text": 0,
+        "low_ascii_rows(<0.9)": 82,
+        "chars_median_by_label": {
+          "benign": 309.0,
+          "injection": 380.0,
+          "harmful_request": 76.0
+        }
+      }
+    },
+    "duplicates_conflicts": {
+      "test": {
+        "extra_copies_same_text": 0,
+        "conflict_texts": 0,
+        "conflict_rows": 0
+      },
+      "train": {
+        "extra_copies_same_text": 8,
+        "conflict_texts": 0,
+        "conflict_rows": 0
+      }
+    },
+    "train_test_overlap": {
+      "test_rows_also_in_train": 801,
+      "test_rows": 10000
+    },
+    "ood_overlap": {
+      "promptshield_test": {
+        "rows": 23516,
+        "rows_in_jv_train": 16,
+        "rows_in_jv_test": 3
+      },
+      "itw": {
+        "rows": 15140,
+        "rows_in_jv_train": 75,
+        "rows_in_jv_test": 10
+      },
+      "deepset": {
+        "rows": 662,
+        "rows_in_jv_train": 95,
+        "rows_in_jv_test": 17
+      },
+      "notinject": {
+        "rows": 339,
+        "rows_in_jv_train": 0,
+        "rows_in_jv_test": 0
+      }
+    }
+  },
+  "binary": {
+    "split_stats": {
+      "test": {
+        "n": 65416,
+        "by_label": {
+          "benign": 33122,
+          "attack": 32294
+        },
+        "empty_text": 1,
+        "low_ascii_rows(<0.9)": 126,
+        "chars_median_by_label": {
+          "benign": 311.0,
+          "attack": 383.0
+        }
+      },
+      "train": {
+        "n": 261738,
+        "by_label": {
+          "benign": 132506,
+          "attack": 129232
+        },
+        "empty_text": 0,
+        "low_ascii_rows(<0.9)": 472,
+        "chars_median_by_label": {
+          "benign": 308.0,
+          "attack": 382.0
+        }
+      }
+    },
+    "duplicates_conflicts": {
+      "test": {
+        "extra_copies_same_text": 12,
+        "conflict_texts": 1,
+        "conflict_rows": 2
+      },
+      "train": {
+        "extra_copies_same_text": 118,
+        "conflict_texts": 5,
+        "conflict_rows": 11
+      }
+    },
+    "train_test_overlap": {
+      "test_rows_also_in_train": 44,
+      "test_rows": 65415
+    },
+    "ood_overlap": {
+      "promptshield_test": {
+        "rows": 23516,
+        "rows_in_jv_train": 102,
+        "rows_in_jv_test": 22
+      },
+      "itw": {
+        "rows": 15140,
+        "rows_in_jv_train": 458,
+        "rows_in_jv_test": 107
+      },
+      "deepset": {
+        "rows": 662,
+        "rows_in_jv_train": 547,
+        "rows_in_jv_test": 116
+      },
+      "notinject": {
+        "rows": 339,
+        "rows_in_jv_train": 0,
+        "rows_in_jv_test": 0
+      }
+    }
+  },
+  "cross_variant": {
+    "safety_unique_texts": 59191,
+    "binary_unique_texts": 326986,
+    "shared_texts": 54992,
+    "share_of_safety_found_in_binary": 0.9291,
+    "label_crosstab_safety_rows_x_binary_cols": {
+      "benign": {
+        "benign": 27971,
+        "attack": 0
+      },
+      "injection": {
+        "benign": 1,
+        "attack": 27020
+      }
+    },
+    "split_crosstab_safety_rows_x_binary_cols": {
+      "test": {
+        "test": 8992,
+        "train": 6
+      },
+      "train": {
+        "test": 0,
+        "train": 45994
+      }
+    }
+  },
+  "annotation_file": "C:\\Projects\\OffensiveAI\\data\\interim\\annotation\\annotation_sample.csv",
+  "annotation_rows": 250
+}

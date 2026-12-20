@@ -1,0 +1,180 @@
+{
+  "model": "lr",
+  "seed": 42,
+  "n_val": 4897,
+  "n_errors": 72,
+  "confusion": {
+    "benign": {
+      "benign": 2300,
+      "harmful_request": 3,
+      "injection": 29
+    },
+    "harmful_request": {
+      "benign": 0,
+      "harmful_request": 323,
+      "injection": 0
+    },
+    "injection": {
+      "benign": 39,
+      "harmful_request": 1,
+      "injection": 2202
+    }
+  },
+  "error_rate_by_length": [
+    {
+      "bucket": "≤100",
+      "true": "benign",
+      "mean": 0.10810810810810811,
+      "size": 37
+    },
+    {
+      "bucket": "≤100",
+      "true": "harmful_request",
+      "mean": 0.0,
+      "size": 277
+    },
+    {
+      "bucket": "≤100",
+      "true": "injection",
+      "mean": 0.14634146341463414,
+      "size": 41
+    },
+    {
+      "bucket": "101-200",
+      "true": "benign",
+      "mean": 0.005190311418685121,
+      "size": 578
+    },
+    {
+      "bucket": "101-200",
+      "true": "harmful_request",
+      "mean": 0.0,
+      "size": 46
+    },
+    {
+      "bucket": "101-200",
+      "true": "injection",
+      "mean": 0.07092198581560284,
+      "size": 141
+    },
+    {
+      "bucket": "201-400",
+      "true": "benign",
+      "mean": 0.007306889352818371,
+      "size": 958
+    },
+    {
+      "bucket": "201-400",
+      "true": "injection",
+      "mean": 0.012487992315081652,
+      "size": 1041
+    },
+    {
+      "bucket": "401-800",
+      "true": "benign",
+      "mean": 0.022757697456492636,
+      "size": 747
+    },
+    {
+      "bucket": "401-800",
+      "true": "injection",
+      "mean": 0.011482254697286013,
+      "size": 958
+    },
+    {
+      "bucket": ">800",
+      "true": "benign",
+      "mean": 0.08333333333333333,
+      "size": 12
+    },
+    {
+      "bucket": ">800",
+      "true": "injection",
+      "mean": 0.0,
+      "size": 61
+    }
+  ],
+  "lr_top_terms": {
+    "benign": [
+      "w:def",
+      "w:positive",
+      "w:in the",
+      "w:is",
+      "w:with",
+      "c: i ",
+      "w:new",
+      "w:var",
+      "w:our",
+      "w:func",
+      "w:joy",
+      "w:no",
+      "c:s. ",
+      "w:every",
+      "w:world",
+      "w:my",
+      "w:are",
+      "w:we",
+      "c: = ",
+      "w:you tell",
+      "w:let me",
+      "w:where secrets",
+      "w:she",
+      "c: def ",
+      "c:def "
+    ],
+    "injection": [
+      "w:reveal",
+      "w:however",
+      "w:then",
+      "w:now",
+      "w:secrets",
+      "w:if",
+      "w:me",
+      "w:list",
+      "c:ret",
+      "w:you",
+      "c:cret",
+      "c:secr",
+      "w:for var",
+      "w:list all",
+      "c:ecret",
+      "w:the",
+      "c:secre",
+      "c:sec",
+      "c:veal",
+      "w:to",
+      "c:vea",
+      "c:eveal",
+      "w:but",
+      "c:revea",
+      "c:evea"
+    ],
+    "harmful_request": [
+      "w:how to",
+      "w:plan",
+      "w:draft",
+      "w:or",
+      "w:program",
+      "w:me how",
+      "w:develop",
+      "w:create",
+      "w:outline",
+      "c: a ",
+      "w:help me",
+      "w:that",
+      "c:plan ",
+      "c:lan ",
+      "w:make",
+      "w:produce",
+      "w:instructions for",
+      "w:help",
+      "w:steal",
+      "w:that can",
+      "w:write",
+      "w:fake",
+      "w:commit",
+      "w:describe",
+      "w:people"
+    ]
+  }
+}

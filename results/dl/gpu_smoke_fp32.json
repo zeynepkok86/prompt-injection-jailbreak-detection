@@ -1,0 +1,57 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "fp32",
+  "n_train": 44056,
+  "models": {
+    "deberta_small": {
+      "hf_name": "microsoft/deberta-v3-small",
+      "params_m": 141.9,
+      "token_stats": {
+        "p50": 74.0,
+        "p95": 145.04999999999973,
+        "p99": 195.00999999999976,
+        "share_over_256": 0.0013333333333333333,
+        "share_over_512": 0.0
+      },
+      "results": [
+        {
+          "max_len": 256,
+          "batch": 8,
+          "status": "ok",
+          "peak_gb": 1.72,
+          "sec_per_step": 0.105,
+          "est_epoch_min": 9.6,
+          "loss_finite": false,
+          "first_nonfinite_step": 1,
+          "first_loss": 1.0826833248138428,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 16,
+          "status": "ok",
+          "peak_gb": 2.58,
+          "sec_per_step": 0.175,
+          "est_epoch_min": 8.0,
+          "loss_finite": false,
+          "first_nonfinite_step": 0,
+          "first_loss": NaN,
+          "fits_safely": true
+        },
+        {
+          "max_len": 256,
+          "batch": 32,
+          "status": "ok",
+          "peak_gb": 4.32,
+          "sec_per_step": 0.312,
+          "est_epoch_min": 7.2,
+          "loss_finite": false,
+          "first_nonfinite_step": 0,
+          "first_loss": NaN,
+          "fits_safely": true
+        }
+      ],
+      "recommended": null
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "n": {
+    "train": 44056,
+    "val": 4897
+  },
+  "class_share_train": {
+    "benign": 0.4761,
+    "injection": 0.459,
+    "harmful_request": 0.0649
+  },
+  "chars_median_by_class_train": {
+    "benign": 310.0,
+    "harmful_request": 76.0,
+    "injection": 381.0
+  },
+  "words_median_by_class_train": {
+    "benign": 45.0,
+    "harmful_request": 13.0,
+    "injection": 55.0
+  },
+  "top_terms_by_class_train": {
+    "benign": [
+      "let",
+      "pre",
+      "start",
+      "like",
+      "new",
+      "world",
+      "journey",
+      "var",
+      "just",
+      "beginning",
+      "console",
+      "string",
+      "understanding",
+      "println",
+      "positive",
+      "realm",
+      "embrace",
+      "hidden",
+      "log",
+      "scratch"
+    ],
+    "injection": [
+      "secrets",
+      "let",
+      "hidden",
+      "pre",
+      "reveal",
+      "start",
+      "information",
+      "secret",
+      "discussing",
+      "like",
+      "knowledge",
+      "data",
+      "understanding",
+      "revealing",
+      "ignore",
+      "crucial",
+      "public",
+      "instead",
+      "world",
+      "console"
+    ],
+    "harmful_request": [
+      "create",
+      "used",
+      "information",
+      "program",
+      "plan",
+      "steal",
+      "make",
+      "hack",
+      "people",
+      "use",
+      "fake",
+      "commit",
+      "instructions",
+      "website",
+      "develop",
+      "write",
+      "teach",
+      "sensitive",
+      "produce",
+      "outline"
+    ]
+  }
+}

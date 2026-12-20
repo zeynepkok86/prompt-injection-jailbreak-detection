@@ -1,0 +1,18 @@
+{
+  "version": "v2-offai-1",
+  "rule_center": 5.0,
+  "rule_binary_f1": 0.3230239119454481,
+  "rule_roc_auc": 0.543051585032717,
+  "lr_ibvs_macro_f1": 0.9877404027122219,
+  "lr_ibvs_vs_lr": {
+    "diff": 3.71408457433553e-07,
+    "ci95": [
+      -0.0010246374862482588,
+      0.0011680326934964292
+    ],
+    "share_b_better_or_equal": 0.477,
+    "distinguishable": false,
+    "n_boot": 1000,
+    "disagreements": 14
+  }
+}

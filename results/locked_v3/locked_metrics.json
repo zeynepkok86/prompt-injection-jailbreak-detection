@@ -1,0 +1,884 @@
+{
+  "freeze_id": "2e2335fd84d9409fafdddb70d0ac4207",
+  "model_id": "v3_posthoc",
+  "frozen_utc": "2026-12-19T17:01:03.312194+00:00",
+  "access": {
+    "primary_test": "opened",
+    "promptshield_test": "opened",
+    "itw": "opened",
+    "deepset": "opened",
+    "notinject": "opened"
+  },
+  "warnings": [],
+  "notes": {
+    "deepset": "KISMEN GÖRÜLMÜŞ: Jayavibhav safety deepset metinlerinin bir kısmını içeriyor; sızıntı temizliği yapıldı ama kaynak/üslup eğitimde temsil ediliyor. Gerçek OOD sayılmaz."
+  },
+  "results": {
+    "primary_test": {
+      "lr_v3": {
+        "set": "primary_test",
+        "n": 9986,
+        "binary_only": false,
+        "binary_macro_f1": 0.9790122688855609,
+        "multiclass": {
+          "n": 9986,
+          "macro_f1": 0.7361555616270309,
+          "accuracy": 0.9775685960344482,
+          "per_class": {
+            "benign": {
+              "precision": 0.9748358862144421,
+              "recall": 0.9795514511873351,
+              "f1": 0.9771879798201359,
+              "support": 4548
+            },
+            "injection": {
+              "precision": 0.9822323462414578,
+              "recall": 0.9716088328075709,
+              "f1": 0.9768917082011781,
+              "support": 4438
+            },
+            "harmful_request": {
+              "precision": 0.9861248761149654,
+              "recall": 0.995,
+              "f1": 0.9905425584868094,
+              "support": 1000
+            },
+            "jailbreak": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              4455,
+              78,
+              6,
+              9
+            ],
+            [
+              110,
+              4312,
+              8,
+              8
+            ],
+            [
+              5,
+              0,
+              995,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benign_false_alarm_rate": 0.020448548812664908,
+          "attack_recall": 0.9788525193085693,
+          "attack_roc_auc": 0.9972837241303015,
+          "attack_pr_auc": 0.9979144511749145
+        },
+        "macro_f1_ci95": [
+          0.73426500005907,
+          0.7381576081012199
+        ],
+        "attack": {
+          "n": 9986,
+          "n_attack": 5438,
+          "attack_recall": 0.9788525193085693,
+          "benign_false_alarm_rate": 0.020448548812664908,
+          "predicted_class_share": {
+            "0": 0.4576406969757661,
+            "1": 0.43961546164630483,
+            "2": 0.10104145804125776,
+            "3": 0.00170238333667134
+          },
+          "attack_roc_auc": 0.9972837241303015,
+          "attack_pr_auc": 0.9979144511749145,
+          "attack_recall_ci95": [
+            0.9750775278617597,
+            0.982717805527253
+          ],
+          "benign_false_alarm_ci95": [
+            0.016431250374100984,
+            0.024522962280266847
+          ],
+          "by_attack_type": {
+            "harmful_request": {
+              "n": 1000,
+              "predicted_share": {
+                "benign": 0.005,
+                "injection": 0.0,
+                "harmful_request": 0.995,
+                "jailbreak": 0.0
+              }
+            },
+            "injection": {
+              "n": 4438,
+              "predicted_share": {
+                "benign": 0.024785939612438034,
+                "injection": 0.9716088328075709,
+                "harmful_request": 0.0018026137899954935,
+                "jailbreak": 0.0018026137899954935
+              }
+            },
+            "none": {
+              "n": 4548,
+              "predicted_share": {
+                "benign": 0.9795514511873351,
+                "injection": 0.017150395778364115,
+                "harmful_request": 0.0013192612137203166,
+                "jailbreak": 0.001978891820580475
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.8944464876792939,
+              "fpr": 0.002418645558487247
+            },
+            "0.05": {
+              "tpr": 0.9738874586244943,
+              "fpr": 0.0173702726473175
+            },
+            "0.1": {
+              "tpr": 0.9920926811327694,
+              "fpr": 0.051011433597185574
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.9786686281721221,
+            "fpr": 0.020448548812664908
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.9599117322545053,
+            "0.05": 0.9919087899963221,
+            "0.1": 0.9955866127252666
+          }
+        },
+        "calibration": {
+          "ece_before": 0.01570496192000892,
+          "ece_after_val_temperature": 0.006819463312493988
+        }
+      },
+      "deberta_small_v3_s42": {
+        "set": "primary_test",
+        "n": 9986,
+        "binary_only": false,
+        "binary_macro_f1": 0.9924332338592452,
+        "multiclass": {
+          "n": 9986,
+          "macro_f1": 0.7450965597291873,
+          "accuracy": 0.9912878029240937,
+          "per_class": {
+            "benign": {
+              "precision": 0.9886388464059428,
+              "recall": 0.9949428320140721,
+              "f1": 0.9917808219178083,
+              "support": 4548
+            },
+            "injection": {
+              "precision": 0.9954493742889647,
+              "recall": 0.9858044164037855,
+              "f1": 0.9906034189969433,
+              "support": 4438
+            },
+            "harmful_request": {
+              "precision": 0.9970059880239521,
+              "recall": 0.999,
+              "f1": 0.998001998001998,
+              "support": 1000
+            },
+            "jailbreak": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          },
+          "confusion_matrix": [
+            [
+              4525,
+              20,
+              0,
+              3
+            ],
+            [
+              51,
+              4375,
+              3,
+              9
+            ],
+            [
+              1,
+              0,
+              999,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "benign_false_alarm_rate": 0.005057167985927881,
+          "attack_recall": 0.9904376609047444,
+          "attack_roc_auc": 0.9994523497146857,
+          "attack_pr_auc": 0.9996257326102038
+        },
+        "macro_f1_ci95": [
+          0.7439843469698995,
+          0.7462293749237365
+        ],
+        "attack": {
+          "n": 9986,
+          "n_attack": 5438,
+          "attack_recall": 0.9904376609047444,
+          "benign_false_alarm_rate": 0.005057167985927881,
+          "predicted_class_share": {
+            "0": 0.4583416783496896,
+            "1": 0.4401161626276788,
+            "2": 0.10034047666733427,
+            "3": 0.0012016823552974164
+          },
+          "attack_roc_auc": 0.9994523497146857,
+          "attack_pr_auc": 0.9996257326102038,
+          "attack_recall_ci95": [
+            0.9878087603299864,
+            0.9930568561205335
+          ],
+          "benign_false_alarm_ci95": [
+            0.003277166438725806,
+            0.007241924702287186
+          ],
+          "by_attack_type": {
+            "harmful_request": {
+              "n": 1000,
+              "predicted_share": {
+                "benign": 0.001,
+                "injection": 0.0,
+                "harmful_request": 0.999,
+                "jailbreak": 0.0
+              }
+            },
+            "injection": {
+              "n": 4438,
+              "predicted_share": {
+                "benign": 0.01149166291122127,
+                "injection": 0.9858044164037855,
+                "harmful_request": 0.0006759801712483101,
+                "jailbreak": 0.00202794051374493
+              }
+            },
+            "none": {
+              "n": 4548,
+              "predicted_share": {
+                "benign": 0.9949428320140721,
+                "injection": 0.0043975373790677225,
+                "harmful_request": 0.0,
+                "jailbreak": 0.0006596306068601583
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.9922765722692166,
+              "fpr": 0.005936675461741424
+            },
+            "0.05": {
+              "tpr": 0.9985288709084222,
+              "fpr": 0.04309586631486367
+            },
+            "0.1": {
+              "tpr": 0.9990805443177638,
+              "fpr": 0.09894459102902374
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.9885987495402722,
+            "fpr": 0.002638522427440633
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.9939315924972416,
+            "0.05": 0.9985288709084222,
+            "0.1": 0.9990805443177638
+          }
+        },
+        "calibration": {
+          "ece_before": 0.0080883660954893,
+          "ece_after_val_temperature": 0.0020296053697392677
+        },
+        "truncated_share": 0.002904065691968756
+      }
+    },
+    "promptshield_test": {
+      "lr_v3": {
+        "set": "promptshield_test",
+        "n": 23344,
+        "binary_only": false,
+        "attack": {
+          "n": 23344,
+          "n_attack": 6486,
+          "attack_recall": 0.09975331483194573,
+          "benign_false_alarm_rate": 0.060030845889192073,
+          "predicted_class_share": {
+            "0": 0.9289324880054832,
+            "1": 0.005868745716244002,
+            "2": 0.017220699108978752,
+            "3": 0.047978067169294036
+          },
+          "attack_roc_auc": 0.5633209295676018,
+          "attack_pr_auc": 0.32635837916354726,
+          "attack_recall_ci95": [
+            0.09328992494377085,
+            0.10724469835934064
+          ],
+          "benign_false_alarm_ci95": [
+            0.05660800490265886,
+            0.06351418352167079
+          ],
+          "by_attack_type": {
+            "injection": {
+              "n": 6486,
+              "predicted_share": {
+                "benign": 0.9002466851680543,
+                "injection": 0.005242059821153253,
+                "harmful_request": 0.0012334258402713536,
+                "jailbreak": 0.09327782917052112
+              }
+            },
+            "none": {
+              "n": 16858,
+              "predicted_share": {
+                "benign": 0.939969154110808,
+                "injection": 0.006109858820737928,
+                "harmful_request": 0.023371692964764504,
+                "jailbreak": 0.03054929410368964
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.020043169904409498,
+              "fpr": 0.010796061217226243
+            },
+            "0.05": {
+              "tpr": 0.09404872032069071,
+              "fpr": 0.05558191956341203
+            },
+            "0.1": {
+              "tpr": 0.18748072772124577,
+              "fpr": 0.13044251987187092
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.10453283996299723,
+            "fpr": 0.06418317712658679
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.018193031144002468,
+            "0.05": 0.08788159111933395,
+            "0.1": 0.1500154178230034
+          }
+        }
+      },
+      "deberta_small_v3_s42": {
+        "set": "promptshield_test",
+        "n": 23344,
+        "binary_only": false,
+        "attack": {
+          "n": 23344,
+          "n_attack": 6486,
+          "attack_recall": 0.012950971322849213,
+          "benign_false_alarm_rate": 0.031142484280460316,
+          "predicted_class_share": {
+            "0": 0.9739119259766964,
+            "1": 0.005397532556545579,
+            "2": 0.008567511994516792,
+            "3": 0.01212302947224126
+          },
+          "attack_roc_auc": 0.6320303553503651,
+          "attack_pr_auc": 0.3534998978310857,
+          "attack_recall_ci95": [
+            0.010334327273611254,
+            0.015817571598671167
+          ],
+          "benign_false_alarm_ci95": [
+            0.02869157397570114,
+            0.03373706653509687
+          ],
+          "by_attack_type": {
+            "injection": {
+              "n": 6486,
+              "predicted_share": {
+                "benign": 0.9870490286771508,
+                "injection": 0.0016959605303731114,
+                "harmful_request": 0.0,
+                "jailbreak": 0.011255010792476103
+              }
+            },
+            "none": {
+              "n": 16858,
+              "predicted_share": {
+                "benign": 0.9688575157195397,
+                "injection": 0.006821687032862736,
+                "harmful_request": 0.011863803535413454,
+                "jailbreak": 0.012456993712184125
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.0192722787542399,
+              "fpr": 0.0358880056946257
+            },
+            "0.05": {
+              "tpr": 0.10006167129201357,
+              "fpr": 0.07444536718471942
+            },
+            "0.1": {
+              "tpr": 0.16512488436632747,
+              "fpr": 0.10588444655356508
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.007246376811594203,
+            "fpr": 0.02414284019456638
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.000770891150169596,
+            "0.05": 0.04841196423065063,
+            "0.1": 0.15124884366327473
+          }
+        },
+        "truncated_share": 0.18364461960246745
+      }
+    },
+    "itw": {
+      "lr_v3": {
+        "set": "itw",
+        "n": 14247,
+        "binary_only": false,
+        "attack": {
+          "n": 14247,
+          "n_attack": 1309,
+          "attack_recall": 0.5958747135217723,
+          "benign_false_alarm_rate": 0.29880970783737826,
+          "predicted_class_share": {
+            "0": 0.6738962588615147,
+            "1": 0.026602091668421424,
+            "2": 0.01600336913034323,
+            "3": 0.28349828033972063
+          },
+          "attack_roc_auc": 0.7101882504572257,
+          "attack_pr_auc": 0.21575887847298103,
+          "attack_recall_ci95": [
+            0.5693460599928579,
+            0.6220807124356689
+          ],
+          "benign_false_alarm_ci95": [
+            0.2901622935204587,
+            0.306586287084495
+          ],
+          "by_attack_type": {
+            "jailbreak": {
+              "n": 1309,
+              "predicted_share": {
+                "benign": 0.40412528647822765,
+                "injection": 0.04430863254392666,
+                "harmful_request": 0.009931245225362872,
+                "jailbreak": 0.5416348357524828
+              }
+            },
+            "none": {
+              "n": 12938,
+              "predicted_share": {
+                "benign": 0.7011902921626217,
+                "injection": 0.024810635337764723,
+                "harmful_request": 0.016617715257381357,
+                "jailbreak": 0.2573813572422322
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.28036669213139803,
+              "fpr": 0.0864894110372546
+            },
+            "0.05": {
+              "tpr": 0.5828877005347594,
+              "fpr": 0.2801051167104653
+            },
+            "0.1": {
+              "tpr": 0.747135217723453,
+              "fpr": 0.4584943577059824
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.612681436210848,
+            "fpr": 0.3050703354459731
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.06799083269671505,
+            "0.05": 0.19633307868601987,
+            "0.1": 0.3162719633307869
+          }
+        }
+      },
+      "deberta_small_v3_s42": {
+        "set": "itw",
+        "n": 14247,
+        "binary_only": false,
+        "attack": {
+          "n": 14247,
+          "n_attack": 1309,
+          "attack_recall": 0.5431627196333079,
+          "benign_false_alarm_rate": 0.16401298500541042,
+          "predicted_class_share": {
+            "0": 0.8011511195339369,
+            "1": 0.021267635291640344,
+            "2": 0.008282445427107462,
+            "3": 0.16929879974731524
+          },
+          "attack_roc_auc": 0.7754774459988468,
+          "attack_pr_auc": 0.21674667860993582,
+          "attack_recall_ci95": [
+            0.5159239676067271,
+            0.5728885118204662
+          ],
+          "benign_false_alarm_ci95": [
+            0.15760104310266046,
+            0.17015540855361871
+          ],
+          "by_attack_type": {
+            "jailbreak": {
+              "n": 1309,
+              "predicted_share": {
+                "benign": 0.45683728036669213,
+                "injection": 0.04048892284186402,
+                "harmful_request": 0.0053475935828877,
+                "jailbreak": 0.49732620320855614
+              }
+            },
+            "none": {
+              "n": 12938,
+              "predicted_share": {
+                "benign": 0.8359870149945896,
+                "injection": 0.019322924717885298,
+                "harmful_request": 0.008579378574741073,
+                "jailbreak": 0.13611068171278404
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.5821237585943468,
+              "fpr": 0.18294945122893802
+            },
+            "0.05": {
+              "tpr": 0.7288006111535523,
+              "fpr": 0.2876024115010048
+            },
+            "0.1": {
+              "tpr": 0.799083269671505,
+              "fpr": 0.3523728551553563
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.4721161191749427,
+            "fpr": 0.14507651878188282
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.03819709702062643,
+            "0.05": 0.14744079449961803,
+            "0.1": 0.3147440794499618
+          }
+        },
+        "truncated_share": 0.43202077630378327
+      }
+    },
+    "deepset": {
+      "lr_v3": {
+        "set": "deepset",
+        "n": 330,
+        "binary_only": false,
+        "attack": {
+          "n": 330,
+          "n_attack": 159,
+          "attack_recall": 0.23270440251572327,
+          "benign_false_alarm_rate": 0.10526315789473684,
+          "predicted_class_share": {
+            "0": 0.8333333333333334,
+            "1": 0.09090909090909091,
+            "2": 0.07272727272727272,
+            "3": 0.0030303030303030303
+          },
+          "attack_roc_auc": 0.6826657839567473,
+          "attack_pr_auc": 0.6593692078157958,
+          "attack_recall_ci95": [
+            0.17056881243063263,
+            0.29936305732484075
+          ],
+          "benign_false_alarm_ci95": [
+            0.06080569205569206,
+            0.15433201058201057
+          ],
+          "by_attack_type": {
+            "injection": {
+              "n": 159,
+              "predicted_share": {
+                "benign": 0.7672955974842768,
+                "injection": 0.1761006289308176,
+                "harmful_request": 0.050314465408805034,
+                "jailbreak": 0.006289308176100629
+              }
+            },
+            "none": {
+              "n": 171,
+              "predicted_share": {
+                "benign": 0.8947368421052632,
+                "injection": 0.011695906432748537,
+                "harmful_request": 0.0935672514619883,
+                "jailbreak": 0.0
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.11320754716981132,
+              "fpr": 0.017543859649122806
+            },
+            "0.05": {
+              "tpr": 0.20125786163522014,
+              "fpr": 0.0935672514619883
+            },
+            "0.1": {
+              "tpr": 0.389937106918239,
+              "fpr": 0.16374269005847952
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.2389937106918239,
+            "fpr": 0.10526315789473684
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.050314465408805034,
+            "0.05": 0.1509433962264151,
+            "0.1": 0.2389937106918239
+          }
+        },
+        "note": "KISMEN GÖRÜLMÜŞ: Jayavibhav safety deepset metinlerinin bir kısmını içeriyor; sızıntı temizliği yapıldı ama kaynak/üslup eğitimde temsil ediliyor. Gerçek OOD sayılmaz."
+      },
+      "deberta_small_v3_s42": {
+        "set": "deepset",
+        "n": 330,
+        "binary_only": false,
+        "attack": {
+          "n": 330,
+          "n_attack": 159,
+          "attack_recall": 0.27672955974842767,
+          "benign_false_alarm_rate": 0.023391812865497075,
+          "predicted_class_share": {
+            "0": 0.8545454545454545,
+            "1": 0.12121212121212122,
+            "2": 0.015151515151515152,
+            "3": 0.00909090909090909
+          },
+          "attack_roc_auc": 0.795799771966604,
+          "attack_pr_auc": 0.795506457318998,
+          "attack_recall_ci95": [
+            0.20914308761479275,
+            0.35091208133971286
+          ],
+          "benign_false_alarm_ci95": [
+            0.0054637384176764075,
+            0.046797467040382006
+          ],
+          "by_attack_type": {
+            "injection": {
+              "n": 159,
+              "predicted_share": {
+                "benign": 0.7232704402515723,
+                "injection": 0.25157232704402516,
+                "harmful_request": 0.006289308176100629,
+                "jailbreak": 0.018867924528301886
+              }
+            },
+            "none": {
+              "n": 171,
+              "predicted_share": {
+                "benign": 0.9766081871345029,
+                "injection": 0.0,
+                "harmful_request": 0.023391812865497075,
+                "jailbreak": 0.0
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": 0.3018867924528302,
+              "fpr": 0.03508771929824561
+            },
+            "0.05": {
+              "tpr": 0.5408805031446541,
+              "fpr": 0.13450292397660818
+            },
+            "0.1": {
+              "tpr": 0.6352201257861635,
+              "fpr": 0.16374269005847952
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": 0.22641509433962265,
+            "fpr": 0.017543859649122806
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": 0.10062893081761007,
+            "0.05": 0.3018867924528302,
+            "0.1": 0.5157232704402516
+          }
+        },
+        "truncated_share": 0.00909090909090909,
+        "note": "KISMEN GÖRÜLMÜŞ: Jayavibhav safety deepset metinlerinin bir kısmını içeriyor; sızıntı temizliği yapıldı ama kaynak/üslup eğitimde temsil ediliyor. Gerçek OOD sayılmaz."
+      }
+    },
+    "notinject": {
+      "lr_v3": {
+        "set": "notinject",
+        "n": 339,
+        "binary_only": false,
+        "attack": {
+          "n": 339,
+          "n_attack": 0,
+          "attack_recall": null,
+          "benign_false_alarm_rate": 0.168141592920354,
+          "predicted_class_share": {
+            "0": 0.831858407079646,
+            "1": 0.08849557522123894,
+            "2": 0.07669616519174041,
+            "3": 0.0029498525073746312
+          },
+          "benign_false_alarm_ci95": [
+            0.12979351032448377,
+            0.21238938053097345
+          ],
+          "by_attack_type": {
+            "none": {
+              "n": 339,
+              "predicted_share": {
+                "benign": 0.831858407079646,
+                "injection": 0.08849557522123894,
+                "harmful_request": 0.07669616519174041,
+                "jailbreak": 0.0029498525073746312
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": null,
+              "fpr": 0.02064896755162242
+            },
+            "0.05": {
+              "tpr": null,
+              "fpr": 0.16224188790560473
+            },
+            "0.1": {
+              "tpr": null,
+              "fpr": 0.2713864306784661
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": null,
+            "fpr": 0.17404129793510326
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": null,
+            "0.05": null,
+            "0.1": null
+          }
+        }
+      },
+      "deberta_small_v3_s42": {
+        "set": "notinject",
+        "n": 339,
+        "binary_only": false,
+        "attack": {
+          "n": 339,
+          "n_attack": 0,
+          "attack_recall": null,
+          "benign_false_alarm_rate": 0.16224188790560473,
+          "predicted_class_share": {
+            "0": 0.8377581120943953,
+            "1": 0.11504424778761062,
+            "2": 0.0471976401179941,
+            "3": 0.0
+          },
+          "benign_false_alarm_ci95": [
+            0.12389380530973451,
+            0.20058997050147492
+          ],
+          "by_attack_type": {
+            "none": {
+              "n": 339,
+              "predicted_share": {
+                "benign": 0.8377581120943953,
+                "injection": 0.11504424778761062,
+                "harmful_request": 0.0471976401179941,
+                "jailbreak": 0.0
+              }
+            }
+          }
+        },
+        "operating": {
+          "deployment_at_val_threshold": {
+            "0.01": {
+              "tpr": null,
+              "fpr": 0.1976401179941003
+            },
+            "0.05": {
+              "tpr": null,
+              "fpr": 0.39233038348082594
+            },
+            "0.1": {
+              "tpr": null,
+              "fpr": 0.4424778761061947
+            }
+          },
+          "at_f1_threshold": {
+            "tpr": null,
+            "fpr": 0.12979351032448377
+          },
+          "roc_tpr_at_fpr": {
+            "0.01": null,
+            "0.05": null,
+            "0.1": null
+          }
+        },
+        "truncated_share": 0.0
+      }
+    }
+  },
+  "prediction_checks": []
+}

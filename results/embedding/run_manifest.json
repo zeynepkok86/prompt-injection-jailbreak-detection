@@ -1,0 +1,22 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_seq_length": 256,
+  "truncation": {
+    "sample": 5000,
+    "tokens_p50": 79.0,
+    "tokens_p95": 150.05000000000018,
+    "share_truncated": 0.0024
+  },
+  "models": [
+    "emb_lr",
+    "emb_lgbm"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "note": "Yalnızca val. Kilitli setlere dokunulmadı."
+}

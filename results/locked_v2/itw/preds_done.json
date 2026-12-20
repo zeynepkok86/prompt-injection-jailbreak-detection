@@ -1,0 +1,14 @@
+{
+  "freeze_id": "9e11c25c5a9f4046be7d72b6dac59f82",
+  "models": [
+    "lr_v2",
+    "deberta_small_v2_s42"
+  ],
+  "info": {
+    "lr_v2": {},
+    "deberta_small_v2_s42": {
+      "truncated_share": 0.43202077630378327
+    }
+  },
+  "recovered": false
+}

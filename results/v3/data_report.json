@@ -1,0 +1,45 @@
+{
+  "sample": {
+    "adversarial_harmful": 6000,
+    "vanilla_harmful": 2000,
+    "vanilla_benign": 2000,
+    "adversarial_benign": 3000
+  },
+  "removed": {
+    "cand": {
+      "exact": 0,
+      "exact_itw": 0,
+      "near_dup": 0
+    },
+    "jb": {
+      "exact": 5,
+      "exact_itw": 5,
+      "near_dup": 0
+    }
+  },
+  "train_v3": {
+    "n": 65744,
+    "labels": {
+      "0": 35480,
+      "1": 20221,
+      "3": 5373,
+      "2": 4670
+    }
+  },
+  "val_v3": {
+    "n": 6197,
+    "labels": {
+      "0": 2814,
+      "1": 2242,
+      "3": 627,
+      "2": 514
+    }
+  },
+  "jb_test": {
+    "n": 2205,
+    "labels": {
+      "3": 2000,
+      "0": 205
+    }
+  }
+}
