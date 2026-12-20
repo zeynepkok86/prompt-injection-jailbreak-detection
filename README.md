@@ -122,3 +122,7 @@ Veri setleri ve eğitilmiş model ağırlıkları lisans ve boyut nedeniyle bu d
 - WildJailbreak (`allenai/wildjailbreak`) için Hugging Face'te erişim onayı gerekir; dosyalar `data/raw/wildjailbreak/` içine konur.
 - Jayavibhav setinin lisansı belirtilmediği için veriler yalnızca yerel, ticari olmayan ders kullanımında tutulmuştur.
 - Modeller betiklerle yeniden eğitilebilir (bkz. `scripts/` ve `PROTOKOL.md`).
+
+## Ekip
+
+- Zeynep Sude Kök ([@zeynepkok86](https://github.com/zeynepkok86))
