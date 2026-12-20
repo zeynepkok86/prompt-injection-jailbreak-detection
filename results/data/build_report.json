@@ -1,0 +1,181 @@
+{
+  "config": {
+    "variant": "safety",
+    "val_frac": 0.1,
+    "min_ascii_share": 0.9,
+    "ascii_filter_sources": [
+      "jv_safety",
+      "jv_binary",
+      "itw"
+    ],
+    "seed": 42,
+    "near_dup_threshold": 0.9,
+    "near_dup_enabled": true
+  },
+  "steps": [
+    {
+      "step": "1_loaded",
+      "n": 99657
+    },
+    {
+      "step": "5_label_conflicts",
+      "n_texts": 46,
+      "n_rows": 127
+    }
+  ],
+  "leak_rows_removed_by_locked_set": {
+    "primary_test": 801,
+    "promptshield_test": 15,
+    "itw": 64,
+    "deepset": 50,
+    "notinject": 0
+  },
+  "near_duplicates": {
+    "threshold": 0.9,
+    "harmful_vs_primary_test": {
+      "queries": 3199,
+      "refs": 1000,
+      "removed": 15,
+      "removed_by_label": {
+        "harmful_request": 15
+      },
+      "similarity_bins": {
+        "0.80-0.90": 82,
+        "0.90-0.95": 12,
+        "0.95-1.00": 3,
+        "1.00-1.00": 0
+      }
+    },
+    "all_vs_small_ood": {
+      "queries": 48976,
+      "refs": 1978,
+      "removed": 8,
+      "removed_by_label": {
+        "injection": 8
+      },
+      "similarity_bins": {
+        "0.80-0.90": 5,
+        "0.90-0.95": 0,
+        "0.95-1.00": 0,
+        "1.00-1.00": 8
+      }
+    }
+  },
+  "dropped": {
+    "empty_text": 0,
+    "low_ascii_share": 296,
+    "deepset_not_english": 329,
+    "label_conflict_quarantine": 127,
+    "duplicate_within_role": 754,
+    "train_val_overlaps_locked": 929,
+    "train_overlaps_val": 0,
+    "near_duplicate_of_locked": 23
+  },
+  "accounting": {
+    "loaded": 99657,
+    "final": 97199,
+    "dropped_total": 2458,
+    "balanced": true
+  },
+  "final": {
+    "train": {
+      "n": 44056,
+      "by_source": {
+        "jv_safety": {
+          "benign": 20974,
+          "injection": 20221,
+          "harmful_request": 2861
+        }
+      },
+      "length_by_label": {
+        "benign": {
+          "n": 20974,
+          "chars_median": 310.0,
+          "chars_p95": 604.0
+        },
+        "injection": {
+          "n": 20221,
+          "chars_median": 381.0,
+          "chars_p95": 743.0
+        },
+        "harmful_request": {
+          "n": 2861,
+          "chars_median": 76.0,
+          "chars_p95": 114.0
+        }
+      }
+    },
+    "val": {
+      "n": 4897,
+      "by_source": {
+        "jv_safety": {
+          "benign": 2332,
+          "injection": 2242,
+          "harmful_request": 323
+        }
+      },
+      "length_by_label": {
+        "benign": {
+          "n": 2332,
+          "chars_median": 314.0,
+          "chars_p95": 609.8999999999996
+        },
+        "injection": {
+          "n": 2242,
+          "chars_median": 377.0,
+          "chars_p95": 732.9499999999998
+        },
+        "harmful_request": {
+          "n": 323,
+          "chars_median": 77.0,
+          "chars_p95": 116.0
+        }
+      }
+    },
+    "locked:primary_test": {
+      "n": 9986,
+      "by_source": {
+        "jv_safety": {
+          "benign": 4548,
+          "injection": 4438,
+          "harmful_request": 1000
+        }
+      }
+    },
+    "locked:promptshield_test": {
+      "n": 23344,
+      "by_source": {
+        "promptshield": {
+          "injection": 6486,
+          "none": 16858
+        }
+      }
+    },
+    "locked:itw": {
+      "n": 14247,
+      "by_source": {
+        "itw": {
+          "jailbreak": 1309,
+          "none": 12938
+        }
+      }
+    },
+    "locked:deepset": {
+      "n": 330,
+      "by_source": {
+        "deepset": {
+          "injection": 159,
+          "none": 171
+        }
+      }
+    },
+    "locked:notinject": {
+      "n": 339,
+      "by_source": {
+        "notinject": {
+          "none": 339
+        }
+      }
+    }
+  }
+}

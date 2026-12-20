@@ -1,17 +1,17 @@
-@"
-# Python ortamı ve önbellekler
+﻿@"
+# Python ortamÄ± ve Ã¶nbellekler
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 
-# Veri: lisans gereği paylaşılmaz
-data/
+# Veri: lisans gereÄŸi paylaÅŸÄ±lmaz
+/data/
 *.parquet
 *.tsv
 *annotation*.csv
 
-# Model ağırlıkları: çok büyük
+# Model aÄŸÄ±rlÄ±klarÄ±: Ã§ok bÃ¼yÃ¼k
 artifacts/models/
 *.joblib
 *.safetensors
@@ -19,11 +19,11 @@ artifacts/models/
 *.pt
 *.pth
 
-# Kök klasördeki çalışma çıktıları (v3_veri.txt vb.)
+# KÃ¶k klasÃ¶rdeki Ã§alÄ±ÅŸma Ã§Ä±ktÄ±larÄ± (v3_veri.txt vb.)
 /*.txt
 !requirements*.txt
 
-# Word geçici dosyaları
+# Word geÃ§ici dosyalarÄ±
 ~$*
 "@ | Set-Content -Encoding utf8 .gitignore
 Get-Content .gitignore | Select-Object -First 5
