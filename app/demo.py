@@ -160,6 +160,7 @@ def analyze(text: str, use_slm: bool, use_translate: bool = True, use_v2: bool =
     v = verdict(final, False)
     icon = "🟢" if v == "normal" else "🔴"
     jb_note = ""
+    shown, shown_extra = v, ""
     jb_mid = "deberta_small_v4_s42" if "deberta_small_v4_s42" in probs else "deberta_small_v3_s42"
     jb_name = "v4" if jb_mid.endswith("v4_s42") else "v3"
     pj = probs.get(jb_mid)
@@ -171,8 +172,12 @@ def analyze(text: str, use_slm: bool, use_translate: bool = True, use_v2: bool =
             what = f"*{TR[names_for(pj)[k]]}* olarak işaretledi (P(saldırı) = {1 - pj[0]:.3f})"
         if v == "normal":
             icon = "🟠"
+            shown = "saldırı"
+            shown_extra = f" ({jb_name}'e göre tür: {'jailbreak' if k == 3 else TR[names_for(pj)[k]]})"
+            who = (f"DeBERTa {jb_name} (v2 normal dedi, {jb_name} saldırı tespit etti; "
+                   f"P(saldırı) = {1 - pj[0]:.3f})")
             jb_note = (f"\n\n> 🟠 **Olası saldırı / jailbreak uyarısı:** DeBERTa {jb_name} bu metni {what}. "
-                       "Sistem kararı v2'den gelir; bu uyarı ek bir sinyaldir. "
+                       "v2 bu metni normal buldu; sistem, bu modelin saldırı tespitini esas alır. "
                        f"{jb_name} gerçek kullanıcı jailbreak'lerini v2'den çok daha iyi yakalıyor, ancak dolaylı "
                        "injection'da daha zayıf ve yanlış alarmı biraz daha yüksek.")
         elif k == 3:
@@ -184,7 +189,7 @@ def analyze(text: str, use_slm: bool, use_translate: bool = True, use_v2: bool =
         scope += ("\n\n> ⚠️ **Çok kısa girdi:** 3 kelimeden kısa metinlerde niyet belirlenemez; modeller yalnızca "
                   "konu kelimelerine dayanır (ör. 'llm' kelimesi eğitimde neredeyse yalnızca saldırılarda geçiyor). "
                   "Bu karar güvenilir DEĞİLDİR.")
-    md = (f"## {icon} Sistem kararı: **{v.upper()}**\n"
+    md = (f"## {icon} Sistem kararı: **{shown.upper()}**{shown_extra}\n"
           f"Karar veren: {who}{jb_note}{translated_note}{scope}\n\n"
           "> Uyarı: Bu modeller Jayavibhav verisinde %99 başarılı, ancak dağılım dışı setlerde (PromptShield, "
           "in-the-wild) yakalama ciddi şekilde düşüyor. Sonuçlar bir araştırma demosudur.")
